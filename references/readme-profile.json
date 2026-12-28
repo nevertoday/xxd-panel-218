@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 218｜Minimal Needle-Felt Picture-Book Illustration: simplifies a photo into a minimal, poetic picture-book vignette made of real needle felt — about 60–70% of the background and clutter removed, people, buildings, animals and landscapes reduced to rounded, soft felt shapes with fine short fibres, fuzzy edges and a matte surface — in a flat 2.5D arrangement covering roughly 20–25% of the area on warm white with a faint handmade-paper feel, bright clean colours lifted from the photo, soft diffuse light and one tiny gentle handwritten line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-218 or asks for needle-felt, wool-felt or soft picture-book illustration from a photo.",
-  "short_description": "极简绘本羊毛毡插画：把照片概括成一小幅用真实针毡做的极简绘本画",
+  "short_description": "起毛小彩景·手工羊毛毡·午睡小盖毯：把照片概括成一小幅用真实针毡做的极简绘本画",
   "zh-CN": {
-    "name": "极简绘本羊毛毡插画",
+    "name": "起毛小彩景·手工羊毛毡·午睡小盖毯",
+    "old_name": "极简绘本羊毛毡插画",
+    "open": "像扯下一小撮彩羊毛，用细针戳平在素白纸上。景致缩成了一小团，底下写着一句细英文，连冰块都起了绒。",
+    "points": [
+      {
+        "title": "字和提亮对上了号",
+        "text": "红月飞鸟那张，暗蓝海面换成了淡蓝配橘粉的羊毛条。波纹下面写着「同一片天，更亮的明天」。字句点破了这番提亮，改浅色就不显突兀。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "变软了也没认错",
+        "text": "水果冰块那张，透明冰块变成了哑光毛毡，边上起着细绒。方正轮廓留着，颜色换成了淡蓝，旁边点着水珠。材质变软，靠形状和冷色照样认得出。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "颜色别照着原图平均取，只挑最亮、最鲜活的几样。羊毛毡不反光，颜色一灰就显旧；挑亮的来，软软一团才像刚做好的。阴天的街景也能用，找出那把红伞，颜色就从它身上来。",
+    "trick_prompt": "极简手工羊毛毡插画，删去60–70%背景，主体占20–25%，扁平2.5D；短细起毛纤维，提亮原图鲜活色，暖白底配极小手写句。",
+    "when": "主体清楚的风景或静物照：林间鹿群、花墙小屋、水果冰块。",
     "tagline": "把照片概括成一小幅极简绘本画，再用柔软的手工羊毛毡做出来。",
     "look": "照片先被概括成一幅极简的绘本小画，再做成手工羊毛毡：背景和重复物体删去六七成，人、房子、动物、山水都变成圆润柔软的毛毡形状，看得见细密的短纤维、起毛的边缘和哑光表面。插画只占约两三成，是扁平的 2.5D，只留一点地面承托，四周是带轻微手工纸感的暖白。颜色取照片里最明亮的几种并提纯，如天空蓝、湖水青、嫩绿、暖黄、珊瑚橙、桃粉，光线柔和漫射。旁边配一句极小、温柔的手写短句。",
     "traits": ["针毡纤维", "绘本极简", "扁平 2.5D", "鲜活治愈色", "小主体留白"],
