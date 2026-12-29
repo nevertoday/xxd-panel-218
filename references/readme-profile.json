@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 218｜Minimal Needle-Felt Picture-Book Illustration: simplifies a photo into a minimal, poetic picture-book vignette made of real needle felt — about 60–70% of the background and clutter removed, people, buildings, animals and landscapes reduced to rounded, soft felt shapes with fine short fibres, fuzzy edges and a matte surface — in a flat 2.5D arrangement covering roughly 20–25% of the area on warm white with a faint handmade-paper feel, bright clean colours lifted from the photo, soft diffuse light and one tiny gentle handwritten line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-218 or asks for needle-felt, wool-felt or soft picture-book illustration from a photo.",
+  "skill_description": "XXD Panel 218｜Fuzzy Little Scene · Hand-Felted Wool · Tiny Nap Blanket: simplifies a photo into a minimal, poetic picture-book vignette made of real needle felt — about 60–70% of the background and clutter removed, people, buildings, animals and landscapes reduced to rounded, soft felt shapes with fine short fibres, fuzzy edges and a matte surface — in a flat 2.5D arrangement covering roughly 20–25% of the area on warm white with a faint handmade-paper feel, bright clean colours lifted from the photo, soft diffuse light and one tiny gentle handwritten line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-218 or asks for needle-felt, wool-felt or soft picture-book illustration from a photo. Formerly Minimal Needle-Felt Picture-Book Illustration.",
   "short_description": "起毛小彩景·手工羊毛毡·午睡小盖毯：把照片概括成一小幅用真实针毡做的极简绘本画",
   "zh-CN": {
     "name": "起毛小彩景·手工羊毛毡·午睡小盖毯",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Minimal Needle-Felt Picture-Book Illustration",
+    "name": "Fuzzy Little Scene · Hand-Felted Wool · Tiny Nap Blanket",
+    "old_name": "Minimal Needle-Felt Picture-Book Illustration",
+    "open": "It looks as if someone had pulled off a little tuft of coloured wool and pressed it flat onto plain white paper with a fine needle. The scene shrinks to a soft little bundle, with a tiny line of English lettering underneath and even the ice cubes gone fuzzy.",
+    "points": [
+      {
+        "title": "The words match the brighter colours",
+        "text": "In the red moon and flying birds image, the dark blue sea becomes strips of pale blue and peachy pink wool. Under the ripples, the words read “Same sky, brighter tomorrows.” The line spells out the brightening, so the lighter colours feel right at home.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "Still recognisable, even when softened",
+        "text": "In the fruit and ice image, the clear ice cubes become matte felt, with fine fuzz around the edges. Their square shapes remain, their colour turns pale blue, and little water droplets sit beside them. The material goes soft, but the shapes and cool colour still make them easy to recognise.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "Don't take an even spread of colours from the original photo. Pick just a few of its brightest, liveliest colours. Felt doesn't reflect light, so dull colours can make it look old; choose bright ones and the soft little bundle looks freshly made. This works for an overcast street scene too: find the red umbrella and take your colours from it.",
+    "trick_prompt": "Minimal hand-felted wool illustration, remove 60–70% of the background, subject takes up 20–25%, flat 2.5D; short fine fuzzy fibres, brighten the original photo's lively colours, warm white background with a tiny handwritten phrase.",
+    "when": "Landscape or still-life photos with a clear subject: deer in the woods, a little house by a flower wall, fruit and ice cubes.",
     "tagline": "Simplifies a photo into a tiny minimal picture-book scene, then makes it in soft handmade needle felt.",
     "look": "Your photo is first simplified into a minimal picture-book scene, then made in handmade needle felt: around two thirds of the background and repeated objects are dropped, and people, houses, animals and landscapes become rounded, soft felt shapes with fine short fibres, fuzzy edges and a matte surface. The illustration fills only a fifth to a quarter of the space, laid out flat in 2.5D with just a hint of ground, on warm white with a faint handmade-paper feel. Colours are the brightest ones in the photo made cleaner, such as sky blue, lake teal, fresh green, warm yellow, coral and peach, under soft diffuse light. One tiny, gentle handwritten line sits nearby.",
     "traits": ["Needle-felt fibre", "Minimal picture book", "Flat 2.5D", "Bright cheerful colour", "Small subject, wide space"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "ミニマルな絵本風ニードルフェルト",
-    "tagline": "写真をごく簡潔な絵本の一場面にまとめ、柔らかな手作りの羊毛フェルトで仕上げます。",
+    "name": "毛羽立つ小景・手作り羊毛フェルト・昼寝の小さな毛布",
+    "old_name": "ミニマルな絵本風ニードルフェルト",
+    "open": "色のついた羊毛をひとつまみちぎって、真っ白な紙の上で細い針をちくちく刺し、平らに押さえたようです。景色は小さなひとかたまりになり、下には細い文字で英語の一文。氷までふわふわしています。",
+    "points": [
+      {
+        "title": "言葉と明るさがぴったり",
+        "text": "赤い月と飛ぶ鳥の絵では、暗い青の海が、淡い青とオレンジがかったピンクのフェルトの帯に変わっています。波紋の下には「Same sky, brighter tomorrows」（同じ空、もっと明るい明日）と書かれています。この言葉が明るくなった色と響き合うので、淡い色に変えても浮きません。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "柔らかくなっても見分けがつく",
+        "text": "フルーツと氷の絵では、透明な氷が、つや消しのフェルトになり、縁には細かな毛羽立ちがあります。四角い輪郭は残し、色は淡い青に変えて、そばに水滴を添えています。素材が柔らかくなっても、形と涼しげな色のおかげで、何の絵かちゃんとわかります。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "色は元の写真から均等に拾わず、いちばん明るく生き生きした色をいくつか選びます。羊毛フェルトは光を反射しないので、色がくすむと古びて見えます。明るい色を選べば、ふんわりしたひとかたまりが作りたてのように見えます。曇りの日の街並みにも使えます。赤い傘を見つけて、その色を手がかりにします。",
+    "trick_prompt": "ミニマルな手作り羊毛フェルトのイラスト。背景を60〜70%削り、主役が画面の20〜25%を占めるように。フラットな2.5D。短く細い繊維の毛羽立ち。元の写真の生き生きした色を明るく引き立てる。生成り色の背景に、ごく小さな手書きの一文。",
+    "when": "主役がはっきりした風景や静物の写真に。森の鹿の群れ、花に囲まれた小屋、果物と氷など。",
+    "tagline": "写真を小さな絵本の一場面にまとめ、柔らかな手作りの羊毛フェルトで形にします。",
     "look": "写真をまずミニマルな絵本の一場面にまとめ、それを手作りの羊毛フェルトにします。背景や繰り返しの物は六〜七割を省き、人、家、動物、山や水辺は丸く柔らかなフェルトの形になり、細かく短い繊維、毛羽立った縁、マットな表面が見えます。イラストは画面の二〜三割ほどで、平たい2.5Dの配置に地面をわずかに残し、まわりはほのかに手漉き紙の風合いがある暖かな白です。色は写真でいちばん明るい色を澄ませた空色、湖の青緑、若草色、暖かい黄、コーラル、ピーチで、光は柔らかく拡散しています。そばにごく小さく優しい手書きの一文が添えられます。",
-    "traits": ["ニードルフェルトの繊維", "ミニマルな絵本", "平たい2.5D", "明るく癒やされる色", "小さな主役と余白"],
+    "traits": ["ニードルフェルトの繊維", "絵本風ミニマル", "フラットな2.5D", "生き生きした明るい色", "小さな主役と広い余白"],
     "good": [
       "シンプルで温かな主役：猫、子ども、小さな家、一本の木",
       "形が丸く色の明るい場面：海辺、芝生、庭、雪だるま",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "미니멀 그림책 양모 펠트 일러스트",
-    "tagline": "사진을 아주 간결한 그림책 한 장면으로 정리한 뒤 부드러운 수제 양모 펠트로 만듭니다.",
+    "name": "보송한 작은 풍경 · 수제 양모 펠트 · 낮잠 담요",
+    "old_name": "미니멀 그림책 양모 펠트 일러스트",
+    "open": "알록달록한 양모를 조금 떼어내 새하얀 종이 위에 가는 바늘로 콕콕 찔러 납작하게 만든 듯해요. 풍경은 작은 덩이로 줄고, 아래에는 작은 영어 문구가 적혀 있어요. 얼음까지 보송보송해졌어요.",
+    "points": [
+      {
+        "title": "문구와 밝은 색이 맞물려요",
+        "text": "붉은 달과 새가 있는 그림에서는 짙은 파란 바다가 옅은 파랑과 오렌지빛 분홍 양모 띠로 바뀌었어요. 물결 아래에는 'Same sky, brighter tomorrows'(같은 하늘, 더 밝은 내일)라고 적혀 있어요. 이 문장이 색을 밝게 바꾼 이유를 짚어 줘서, 옅은 색도 어색하지 않아요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "부드러워져도 알아볼 수 있어요",
+        "text": "과일과 얼음 조각이 있는 그림에서는 투명한 얼음이 무광 펠트로 바뀌고 가장자리에 잔털이 보송하게 살아 있어요. 네모난 윤곽은 그대로 두고 색은 옅은 파랑으로 바꿨으며, 옆에는 물방울을 찍어 놓았어요. 소재가 부드러워져도 모양과 차가운 색 덕분에 알아볼 수 있어요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "색을 원본 사진에서 고르게 뽑지 말고, 가장 밝고 생기 있는 몇 가지를 골라요. 양모 펠트는 빛을 반사하지 않아서 색이 탁해지면 낡아 보여요. 밝은 색을 고르면 부드러운 덩이가 갓 만든 것처럼 보여요. 흐린 날의 거리 풍경에도 쓸 수 있어요. 빨간 우산을 찾아 그 색을 가져오면 돼요.",
+    "trick_prompt": "미니멀한 수제 양모 펠트 일러스트, 배경 60–70% 생략, 주인공이 화면의 20–25%를 차지하는 평면적인 2.5D 구성, 짧고 가는 보송한 섬유, 원본 사진에서 생기 있는 색을 골라 밝게 조정, 따뜻한 흰색 바탕, 아주 작은 손글씨 문장",
+    "when": "주인공이 또렷한 풍경이나 정물 사진: 숲속 사슴 무리, 꽃으로 뒤덮인 담벼락과 작은 집, 과일과 얼음.",
+    "tagline": "사진을 작고 간결한 그림책 장면으로 추린 뒤, 부드러운 수제 양모 펠트로 만들어요.",
     "look": "사진을 먼저 미니멀한 그림책 한 장면으로 정리하고, 이를 손으로 만든 양모 펠트로 옮깁니다. 배경과 반복되는 사물은 6~7할을 덜어내고, 사람, 집, 동물, 산과 물은 둥글고 부드러운 펠트 형태가 되어 촘촘하고 짧은 섬유, 보풀이 인 가장자리, 무광 표면이 보입니다. 일러스트는 화면의 2~3할 정도이며 납작한 2.5D 배치에 바닥만 살짝 남기고, 주변은 은은한 수제 종이 느낌의 따뜻한 흰색입니다. 색은 사진에서 가장 밝은 색을 맑게 다듬은 하늘색, 호수 청록, 연두, 따뜻한 노랑, 산호색, 복숭아색이고 빛은 부드럽게 퍼집니다. 옆에는 아주 작고 다정한 손글씨 한 줄이 들어갑니다.",
-    "traits": ["니들 펠트 섬유", "미니멀 그림책", "납작한 2.5D", "밝고 산뜻한 색", "작은 주인공과 여백"],
+    "traits": ["바늘로 만든 펠트 섬유", "미니멀한 그림책풍", "평면적인 2.5D", "생기 있고 편안한 색", "작은 주인공과 넉넉한 여백"],
     "good": [
       "단순하고 따뜻한 주인공: 고양이, 아이, 작은 집, 나무 한 그루",
       "형태가 둥글고 색이 밝은 장면: 바닷가, 잔디밭, 정원, 눈사람",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "رسوم كتاب مصور مبسطة من اللباد",
-    "tagline": "يبسّط الصورة إلى مشهد صغير من كتاب مصوّر ثم يصنعه من لباد الإبرة اليدوي الناعم.",
+    "name": "مشهد صغير بزغب ناعم · لباد صوف يدوي · بطانية قيلولة صغيرة",
+    "old_name": "رسوم كتاب مصور مبسطة من اللباد",
+    "open": "كأن خصلة صغيرة من صوفٍ بألوان شتى انتُزعت، ثم ثُبّتت وخزاً بإبرة رفيعة على ورق أبيض سادة. انكمش المشهد إلى كتلة صغيرة، وتحتها جملة إنجليزية دقيقة، وحتى مكعّبات الثلج اكتست بزغب.",
+    "points": [
+      {
+        "title": "انسجام العبارة مع الألوان الفاتحة",
+        "text": "في صورة القمر الأحمر والطيور، استُبدل سطح البحر الأزرق الداكن بشرائط صوفية زرقاء فاتحة ووردية برتقالية. وتحت تموّجات الماء كُتبت عبارة «Same sky, brighter tomorrows» (السماء نفسها، وغدٌ أكثر إشراقاً). تكشف العبارة سرّ تفتيح الألوان، لذلك لا يبدو تغييرها مفاجئاً.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "تغيّرت الخامة وظلّت الأشياء واضحة",
+        "text": "في صورة الفاكهة ومكعّبات الثلج، تحوّلت المكعّبات الشفافة إلى لباد مطفأ ذي زغب ناعم على الحواف. بقيت زواياها المربّعة كما هي، وصار لونها أزرق فاتحاً، مع قطرات ماء صغيرة بجانبها. حتى بعد أن صارت الخامة ألين، ظلّ شكلها ولونها البارد كافيين للتعرّف عليها.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "لا تستخرج الألوان بالتساوي من الصورة الأصلية؛ اختر فقط الألوان الأشد سطوعاً وحيوية. الصوف الملبّد لا يعكس الضوء، وإذا بهتت ألوانه بدا قديماً. اختر الألوان المضيئة، فتبدو الكتلة الناعمة كأنها صُنعت للتو. ويناسب هذا أيضاً مشهد شارع في يوم غائم؛ يكفي أن تستلهم اللون من المظلّة الحمراء.",
+    "trick_prompt": "رسم توضيحي بسيط للغاية من الصوف الملبّد يدوياً، حذف 60–70% من الخلفية، يشغل العنصر الرئيسي 20–25% من الصورة، أسلوب مسطّح 2.5D؛ ألياف قصيرة وناعمة ذات زغب خفيف، تفتيح الألوان الحيوية في الصورة الأصلية، خلفية بيضاء دافئة مع عبارة صغيرة جداً بخط اليد.",
+    "when": "لصور المناظر الطبيعية أو الأشياء الساكنة ذات العناصر الرئيسية الواضحة: قطيع غزلان بين الأشجار، بيت صغير بجدار من الزهور، فاكهة ومكعّبات ثلج.",
+    "tagline": "يحوّل الصورة إلى مشهد صغير وبسيط من كتاب مصوّر، ثم يصنعه من لباد صوفي ناعم بإبرة التلبيد.",
     "look": "تُبسَّط صورتك أولاً إلى مشهد بسيط من كتاب مصوّر، ثم يُصنع من لباد الإبرة اليدوي: يُحذف نحو ثلثي الخلفية والأشياء المتكررة، ويصبح الأشخاص والبيوت والحيوانات والمناظر أشكالاً لبادية مستديرة ناعمة تظهر فيها ألياف قصيرة دقيقة وحواف زغبية وسطح غير لامع. لا يشغل الرسم إلا خُمس المساحة إلى ربعها، في ترتيب مسطّح ثنائي ونصف الأبعاد مع إيحاء بسيط بالأرض، على أبيض دافئ فيه ملمس خفيف للورق اليدوي. الألوان هي أكثر ألوان الصورة إشراقاً بعد تنقيتها، مثل أزرق السماء وفيروزي البحيرة والأخضر الطري والأصفر الدافئ والمرجاني والخوخي، تحت ضوء ناعم منتشر. وترافقه عبارة قصيرة رقيقة صغيرة جداً بخط اليد.",
-    "traits": ["ألياف لباد الإبرة", "كتاب مصوّر بسيط", "تسطيح ثنائي ونصف الأبعاد", "ألوان مشرقة مبهجة", "عنصر صغير وفراغ واسع"],
+    "traits": ["ألياف الصوف الملبّد بالإبرة", "بساطة كتب الصور", "أسلوب مسطّح بتأثير 2.5D", "ألوان زاهية تبعث على البهجة", "عنصر صغير ومساحة بيضاء واسعة"],
     "good": [
       "عناصر بسيطة دافئة: قطة، طفل، بيت صغير، شجرة",
       "مشاهد مستديرة الأشكال زاهية الألوان: شاطئ، مرج، حديقة، رجل ثلج",

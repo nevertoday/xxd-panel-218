@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 218｜Minimal Needle-Felt Picture-Book Illustration
+# XXD Panel 218｜Fuzzy Little Scene · Hand-Felted Wool · Tiny Nap Blanket
 
 **Simplifies a photo into a tiny minimal picture-book scene, then makes it in soft handmade needle felt.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It looks as if someone had pulled off a little tuft of coloured wool and pressed it flat onto plain white paper with a fine needle. The scene shrinks to a soft little bundle, with a tiny line of English lettering underneath and even the ice cubes gone fuzzy.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="The words match the brighter colours"><br><strong>The words match the brighter colours</strong><br>In the red moon and flying birds image, the dark blue sea becomes strips of pale blue and peachy pink wool. Under the ripples, the words read “Same sky, brighter tomorrows.” The line spells out the brightening, so the lighter colours feel right at home.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Still recognisable, even when softened"><br><strong>Still recognisable, even when softened</strong><br>In the fruit and ice image, the clear ice cubes become matte felt, with fine fuzz around the edges. Their square shapes remain, their colour turns pale blue, and little water droplets sit beside them. The material goes soft, but the shapes and cool colour still make them easy to recognise.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Don't take an even spread of colours from the original photo. Pick just a few of its brightest, liveliest colours. Felt doesn't reflect light, so dull colours can make it look old; choose bright ones and the soft little bundle looks freshly made. This works for an overcast street scene too: find the red umbrella and take your colours from it.
+
+Copy this line:
+
+> Minimal hand-felted wool illustration, remove 60–70% of the background, subject takes up 20–25%, flat 2.5D; short fine fuzzy fibres, brighten the original photo's lively colours, warm white background with a tiny handwritten phrase.
+
+**When to use it:** Landscape or still-life photos with a clear subject: deer in the woods, a little house by a flower wall, fruit and ice cubes.
+
+**Formerly:** Minimal Needle-Felt Picture-Book Illustration<br>**Keywords:** Needle-felt fibre · Minimal picture book · Flat 2.5D · Bright cheerful colour · Small subject, wide space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 218 prompt.
 
-- **What it looks like:** Your photo is first simplified into a minimal picture-book scene, then made in handmade needle felt: around two thirds of the background and repeated objects are dropped, and people, houses, animals and landscapes become rounded, soft felt shapes with fine short fibres, fuzzy edges and a matte surface. The illustration fills only a fifth to a quarter of the space, laid out flat in 2.5D with just a hint of ground, on warm white with a faint handmade-paper feel. Colours are the brightest ones in the photo made cleaner, such as sky blue, lake teal, fresh green, warm yellow, coral and peach, under soft diffuse light. One tiny, gentle handwritten line sits nearby.
-- **Keywords:** Needle-felt fibre · Minimal picture book · Flat 2.5D · Bright cheerful colour · Small subject, wide space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
